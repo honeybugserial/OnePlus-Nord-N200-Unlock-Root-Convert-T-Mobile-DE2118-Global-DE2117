@@ -1,7 +1,7 @@
 # OnePlus Nord N200 5G Toolkit
 
 <p align="center">
-  <img src="https://github.com/honeybugserial/OnePlus-Nord-N200-Unlock-Root-Convert-T-Mobile-DE2118-Global-DE2117/blob/main/ohnordynordynordy.jpg?raw=true" alt="OnePlus Nord N200 5G: Unlock, Root, Convert T-Mobile DE2118 to Global DE2117" width="800">
+  <img src="https://github.com/honeybugserial/OnePlus-Nord-N200-Unlock-Root-Convert-T-Mobile-DE2118-Global-DE2117/blob/main/ohnordynordynordy.png?raw=true" alt="OnePlus Nord N200 5G: Unlock, Root, Convert T-Mobile DE2118 to Global DE2117" width="800">
 </p>
 
 My personal archive for the OnePlus Nord N200 5G (codename `dre`): firmware, MSM unbrick and conversion packages, the root files, and debloat scripts.
