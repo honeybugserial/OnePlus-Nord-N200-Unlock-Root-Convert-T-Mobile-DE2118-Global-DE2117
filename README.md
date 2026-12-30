@@ -148,3 +148,6 @@ An OTA replaces the patched boot image, so root is gone. Get the boot image for 
 **Other useful references**
 - LineageOS wiki for dre: https://wiki.lineageos.org/devices/dre/
 - Oxygen Updater (full OTA zips straight from OnePlus): https://oxygenupdater.com
+
+
+[![Hits](https://hits.sh/github.com/honeybugserial/OnePlus-Nord-N200-Unlock-Root-Convert-T-Mobile-DE2118-Global-DE2117.svg)](https://hits.sh/github.com/honeybugserial/OnePlus-Nord-N200-Unlock-Root-Convert-T-Mobile-DE2118-Global-DE2117/)
